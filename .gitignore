@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+# Credenciales/certificados de túneles: nunca se suben
+*.pem
+cert.pem
+credentials*.json
+.cloudflared/

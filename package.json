@@ -1,0 +1,16 @@
+{
+  "name": "syncboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SyncBoard: lienzo colaborativo en tiempo real (Node.js + ws + RxJS) con arquitectura Functional Core, Imperative Shell",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "rxjs": "^7.8.1",
+    "ws": "^8.18.0"
+  }
+}
