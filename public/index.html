@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SyncBoard · lienzo colaborativo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Pantalla de ingreso -->
+  <section id="joinScreen" class="join">
+    <form id="joinForm" class="card">
+      <h1>SyncBoard</h1>
+      <p class="muted">Lienzo colaborativo en tiempo real</p>
+      <label>Código de sala
+        <input id="roomInput" maxlength="20" placeholder="Ej: SALA-7K2Q" autocomplete="off" required />
+      </label>
+      <label>Tu nombre
+        <input id="userInput" maxlength="20" placeholder="Ej: Ana" autocomplete="off" required />
+      </label>
+      <p id="joinError" class="error" hidden></p>
+      <div class="row">
+        <button type="submit" class="primary">Entrar a la sala</button>
+        <button type="button" id="newRoomBtn">Crear sala nueva</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Aplicación -->
+  <div id="app" hidden>
+    <header class="topbar">
+      <strong>SyncBoard</strong>
+      <span id="roomLabel" class="chip"></span>
+      <span id="statusPill" class="pill offline">Desconectado</span>
+      <span id="versionLabel" class="muted">v0</span>
+      <span id="pendingLabel" class="muted"></span>
+      <span class="spacer"></span>
+      <label class="check" title="Retrasa 3 s el envío de tus operaciones para provocar un conflicto a propósito">
+        <input type="checkbox" id="latencyChk" /> Simular latencia (3 s)
+      </label>
+      <button id="dropBtn" title="Cierra el WebSocket para probar la reconexión">Simular caída</button>
+      <button id="copyLinkBtn">Copiar enlace</button>
+    </header>
+
+    <main class="layout">
+      <aside class="tools">
+        <button class="tool active" data-tool="select">✋ Mover</button>
+        <button class="tool" data-tool="pen">✏️ Lápiz</button>
+        <button class="tool" data-tool="rect">▭ Rectángulo</button>
+        <button class="tool" data-tool="ellipse">◯ Elipse</button>
+        <button class="tool" data-tool="note">📝 Nota</button>
+        <hr />
+        <label>Color <input type="color" id="colorInput" value="#2563eb" /></label>
+        <label>Grosor
+          <select id="sizeSelect">
+            <option value="2">Fino</option>
+            <option value="4" selected>Medio</option>
+            <option value="8">Grueso</option>
+            <option value="16">Muy grueso</option>
+          </select>
+        </label>
+        <hr />
+        <p class="muted small">Selección</p>
+        <button id="applyColorBtn" disabled>Aplicar color</button>
+        <button id="editTextBtn" disabled>Editar texto</button>
+        <button id="deleteBtn" disabled>Eliminar</button>
+        <hr />
+        <button id="clearBtn" class="danger">Limpiar lienzo</button>
+      </aside>
+
+      <section class="stage"><canvas id="board"></canvas></section>
+
+      <aside class="side">
+        <h3>Conectados</h3>
+        <ul id="usersList"></ul>
+        <h3>Historial</h3>
+        <ul id="historyList" class="history"></ul>
+      </aside>
+    </main>
+  </div>
+
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
