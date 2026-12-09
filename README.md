@@ -9,8 +9,12 @@ Varias personas entran a la misma sala y dibujan/organizan ideas sobre un lienzo
 
 | Integrante | Aportes principales |
 |---|---|
-| _[Nombre 1]_ | _[JEREMY SHAIR QUIMI ALAVA]_ |
-| _[Nombre 2]_ | _[ANDY WILLIAM RUIZ MERA]_ |
+| _[JEREMY SHAIR QUIMI ALAVA]_ |
+ _[ANDY WILLIAM RUIZ MERA]_ |
+
+ LINK DE VIDEO DEMOSTRANDO COMO FUNCIONA:
+ https://upse-my.sharepoint.com/:v:/g/personal/andy_ruizmera4576_upse_edu_ec/IQDiHP-9lWL-SIutjDqf-MPiAQC1_cYaEdv4nQDhNnb1ju8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=b9S68B
+ 
 
 
 ## Stack
